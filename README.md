@@ -6,8 +6,9 @@ What I’m working on
 Vibe coded
 
 - [WindowSwitch](https://github.com/sanjay7178/WindowsSwitch) gives me a visual picker for switching between windows of the same app on macOS. I built it with Cursor because I missed my GNOME shortcut.
+- [go-ukip](https://github.com/sanjay7178/go-ukip)
 
-Hardware: [stm32-f303re-e220-lora](https://github.com/sanjay7178/stm32-f303re-e220-lora) , 
+Hardware: [stm32-f303re-e220-lora](https://github.com/sanjay7178/stm32-f303re-e220-lora)
 
 My FOSS activity
 
